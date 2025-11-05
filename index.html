@@ -4,23 +4,77 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Todo List App</title>
+    <!-- Use Inter for cleaner UI -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <div class="container">
-      <div class="header-row">
-        <h1>My Todo List</h1>
-        <div class="user-controls" id="user-controls">
-          <span id="current-user"></span>
-          <button id="logout-btn">Logout</button>
+    <header class="site-header">
+      <div class="brand">
+        <!-- small inline logo -->
+        <svg
+          class="logo"
+          width="36"
+          height="36"
+          viewBox="0 0 24 24"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden
+        >
+          <rect x="3" y="3" width="18" height="18" rx="6" fill="url(#g)" />
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop stop-color="#667eea" offset="0%" />
+              <stop stop-color="#764ba2" offset="100%" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <h1 class="brand-title">Todo</h1>
+        <p class="brand-sub">Simple, focused task tracking</p>
+      </div>
+      <nav class="site-cta">
+        <a class="btn ghost" href="login.html">Sign in</a>
+      </nav>
+      <div id="user-controls" class="user-controls"></div>
+    </header>
+
+    <main class="hero-area">
+      <section class="hero-card container">
+        <div class="hero-intro">
+          <h2>Get things done, one task at a time</h2>
+          <p class="lead">
+            A lightweight Todo app to capture your tasks quickly. Organize,
+            complete and revisit — nothing more, nothing less.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="login.html">Get Started</a>
+            <a class="btn ghost" href="#features">Learn more</a>
+          </div>
         </div>
-      </div>
-      <div class="input-section">
-        <input type="text" id="todo-input" placeholder="Add a new todo..." />
-        <button id="add-btn">Add</button>
-      </div>
-      <ul id="todo-list"></ul>
-    </div>
+        <aside class="hero-panel">
+          <div class="panel-card">
+            <div class="panel-header">
+              <span id="current-user" class="panel-user"></span>
+              <button id="logout-btn" class="btn small danger">Logout</button>
+            </div>
+            <div class="input-section">
+              <input
+                type="text"
+                id="todo-input"
+                placeholder="Add a new todo..."
+              />
+              <button id="add-btn">Add</button>
+            </div>
+            <ul id="todo-list"></ul>
+          </div>
+        </aside>
+      </section>
+    </main>
     <script src="script.js"></script>
   </body>
 </html>
