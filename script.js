@@ -14,6 +14,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Typing effect for hero subtitle (optional)
   initTypingEffect();
+
+  // Footer functionality
+  initFooter();
 });
 
 function initNavigation() {
@@ -300,3 +303,71 @@ const animationStyles = `
 const animationStyleSheet = document.createElement("style");
 animationStyleSheet.textContent = animationStyles;
 document.head.appendChild(animationStyleSheet);
+
+function initFooter() {
+  // Newsletter subscription
+  initNewsletter();
+
+  // Back to top button
+  initBackToTop();
+}
+
+function initNewsletter() {
+  const newsletterBtn = document.getElementById("newsletter-btn");
+  const newsletterEmail = document.getElementById("newsletter-email");
+
+  if (newsletterBtn && newsletterEmail) {
+    newsletterBtn.addEventListener("click", function () {
+      const email = newsletterEmail.value.trim();
+
+      if (!email) {
+        showNotification("Please enter your email address.", "error");
+        return;
+      }
+
+      // Basic email validation
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        showNotification("Please enter a valid email address.", "error");
+        return;
+      }
+
+      // Simulate newsletter subscription
+      showNotification(
+        "Thank you for subscribing! You'll receive updates soon.",
+        "success"
+      );
+      newsletterEmail.value = "";
+    });
+
+    // Allow Enter key to submit
+    newsletterEmail.addEventListener("keypress", function (e) {
+      if (e.key === "Enter") {
+        newsletterBtn.click();
+      }
+    });
+  }
+}
+
+function initBackToTop() {
+  const backToTopBtn = document.getElementById("back-to-top");
+
+  if (backToTopBtn) {
+    // Show/hide button based on scroll position
+    window.addEventListener("scroll", function () {
+      if (window.scrollY > 300) {
+        backToTopBtn.classList.add("show");
+      } else {
+        backToTopBtn.classList.remove("show");
+      }
+    });
+
+    // Scroll to top when clicked
+    backToTopBtn.addEventListener("click", function () {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    });
+  }
+}
