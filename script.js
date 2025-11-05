@@ -3,9 +3,6 @@ document.addEventListener("DOMContentLoaded", function () {
   // Navigation functionality
   initNavigation();
 
-  // Contact form handling
-  initContactForm();
-
   // Smooth scrolling for anchor links
   initSmoothScrolling();
 
@@ -72,42 +69,6 @@ function initNavigation() {
   });
 }
 
-function initContactForm() {
-  const contactForm = document.getElementById("contactForm");
-
-  if (contactForm) {
-    contactForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-
-      // Get form data
-      const formData = new FormData(contactForm);
-      const data = Object.fromEntries(formData);
-
-      // Basic validation
-      if (!data.name || !data.email || !data.message) {
-        showNotification("Please fill in all required fields.", "error");
-        return;
-      }
-
-      // Email validation
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!emailRegex.test(data.email)) {
-        showNotification("Please enter a valid email address.", "error");
-        return;
-      }
-
-      // Simulate form submission (replace with actual API call)
-      showNotification(
-        "Thank you for your message! I'll get back to you soon.",
-        "success"
-      );
-
-      // Reset form
-      contactForm.reset();
-    });
-  }
-}
-
 function initSmoothScrolling() {
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     anchor.addEventListener("click", function (e) {
@@ -144,9 +105,7 @@ function initScrollAnimations() {
 
   // Observe elements for animation
   document
-    .querySelectorAll(
-      ".skill-category, .project-card, .timeline-item, .contact-item"
-    )
+    .querySelectorAll(".skill-category, .project-card, .timeline-item")
     .forEach((el) => {
       observer.observe(el);
     });
