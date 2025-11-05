@@ -3,78 +3,467 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Todo List App</title>
-    <!-- Use Inter for cleaner UI -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
-      rel="stylesheet"
+    <title>Charls - Full Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Charls, a passionate full stack developer specializing in modern web technologies"
     />
     <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <header class="site-header">
-      <div class="brand">
-        <!-- small inline logo -->
-        <svg
-          class="logo"
-          width="36"
-          height="36"
-          viewBox="0 0 24 24"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-          aria-hidden
-        >
-          <rect x="3" y="3" width="18" height="18" rx="6" fill="url(#g)" />
-          <defs>
-            <linearGradient id="g" x1="0" x2="1">
-              <stop stop-color="#667eea" offset="0%" />
-              <stop stop-color="#764ba2" offset="100%" />
-            </linearGradient>
-          </defs>
-        </svg>
-        <h1 class="brand-title">Todo</h1>
-        <p class="brand-sub">Simple, focused task tracking</p>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <a href="#home">Charls</a>
+        </div>
+        <div class="nav-menu">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
       </div>
-      <nav class="site-cta">
-        <a class="btn ghost" href="login.html">Sign in</a>
-      </nav>
-      <div id="user-controls" class="user-controls"></div>
-    </header>
+    </nav>
 
-    <main class="hero-area">
-      <section class="hero-card container">
-        <div class="hero-intro">
-          <h2>Get things done, one task at a time</h2>
-          <p class="lead">
-            A lightweight Todo app to capture your tasks quickly. Organize,
-            complete and revisit — nothing more, nothing less.
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Hi, I'm <span class="highlight">Charls</span>
+          </h1>
+          <h2 class="hero-subtitle">Full Stack Developer</h2>
+          <p class="hero-description">
+            I create exceptional digital experiences through clean code and
+            innovative solutions. Passionate about building scalable web
+            applications and solving complex problems.
           </p>
-          <div class="hero-actions">
-            <a class="btn primary" href="login.html">Get Started</a>
-            <a class="btn ghost" href="#features">Learn more</a>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
           </div>
         </div>
-        <aside class="hero-panel">
-          <div class="panel-card">
-            <div class="panel-header">
-              <span id="current-user" class="panel-user"></span>
-              <button id="logout-btn" class="btn small danger">Logout</button>
-            </div>
-            <div class="input-section">
-              <input
-                type="text"
-                id="todo-input"
-                placeholder="Add a new todo..."
-              />
-              <button id="add-btn">Add</button>
-            </div>
-            <ul id="todo-list"></ul>
+        <div class="hero-image">
+          <div class="profile-image">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face"
+              alt="Charls - Full Stack Developer"
+            />
           </div>
-        </aside>
-      </section>
-    </main>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+        <p>Scroll Down</p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2>About Me</h2>
+          <p>Get to know me better</p>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <h3>Passionate Developer & Problem Solver</h3>
+            <p>
+              With over 5 years of experience in full stack development, I
+              specialize in creating robust, scalable, and user-friendly web
+              applications. My journey in tech started with a curiosity about
+              how things work behind the scenes, and it has evolved into a
+              passion for crafting digital solutions that make a difference.
+            </p>
+            <p>
+              I believe in writing clean, maintainable code and staying
+              up-to-date with the latest technologies. When I'm not coding, you
+              can find me exploring new frameworks, contributing to open-source
+              projects, or sharing knowledge with the developer community.
+            </p>
+            <div class="about-stats">
+              <div class="stat">
+                <h4>50+</h4>
+                <p>Projects Completed</p>
+              </div>
+              <div class="stat">
+                <h4>5+</h4>
+                <p>Years Experience</p>
+              </div>
+              <div class="stat">
+                <h4>30+</h4>
+                <p>Happy Clients</p>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=500&h=400&fit=crop"
+              alt="Coding workspace"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-header">
+          <h2>My Skills</h2>
+          <p>Technologies I work with</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <h3><i class="fas fa-code"></i> Frontend</h3>
+            <div class="skill-items">
+              <span class="skill-tag">HTML5</span>
+              <span class="skill-tag">CSS3</span>
+              <span class="skill-tag">JavaScript</span>
+              <span class="skill-tag">React</span>
+              <span class="skill-tag">Vue.js</span>
+              <span class="skill-tag">TypeScript</span>
+              <span class="skill-tag">Sass/SCSS</span>
+              <span class="skill-tag">Tailwind CSS</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fas fa-server"></i> Backend</h3>
+            <div class="skill-items">
+              <span class="skill-tag">Node.js</span>
+              <span class="skill-tag">Python</span>
+              <span class="skill-tag">PHP</span>
+              <span class="skill-tag">Express.js</span>
+              <span class="skill-tag">Django</span>
+              <span class="skill-tag">Laravel</span>
+              <span class="skill-tag">REST APIs</span>
+              <span class="skill-tag">GraphQL</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fas fa-database"></i> Database</h3>
+            <div class="skill-items">
+              <span class="skill-tag">MongoDB</span>
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">MySQL</span>
+              <span class="skill-tag">Redis</span>
+              <span class="skill-tag">Firebase</span>
+              <span class="skill-tag">Prisma</span>
+            </div>
+          </div>
+          <div class="skill-category">
+            <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+            <div class="skill-items">
+              <span class="skill-tag">Git</span>
+              <span class="skill-tag">Docker</span>
+              <span class="skill-tag">AWS</span>
+              <span class="skill-tag">Linux</span>
+              <span class="skill-tag">Figma</span>
+              <span class="skill-tag">Jest</span>
+              <span class="skill-tag">Webpack</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <h2>My Projects</h2>
+          <p>Some of my recent work</p>
+        </div>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop"
+                alt="E-commerce Platform"
+              />
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link" title="View Live Demo"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-link" title="View Source Code"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>E-commerce Platform</h3>
+              <p>
+                A full-stack e-commerce solution with React frontend, Node.js
+                backend, and MongoDB database. Features include user
+                authentication, payment integration, and admin dashboard.
+              </p>
+              <div class="project-tech">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>MongoDB</span>
+                <span>Stripe</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop"
+                alt="Task Management App"
+              />
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link" title="View Live Demo"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-link" title="View Source Code"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Task Management App</h3>
+              <p>
+                A collaborative task management application built with Vue.js
+                and Firebase. Real-time updates, team collaboration, and project
+                tracking features.
+              </p>
+              <div class="project-tech">
+                <span>Vue.js</span>
+                <span>Firebase</span>
+                <span>Vuex</span>
+                <span>Tailwind CSS</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&h=400&fit=crop"
+                alt="Weather Dashboard"
+              />
+              <div class="project-overlay">
+                <div class="project-links">
+                  <a href="#" class="project-link" title="View Live Demo"
+                    ><i class="fas fa-external-link-alt"></i
+                  ></a>
+                  <a href="#" class="project-link" title="View Source Code"
+                    ><i class="fab fa-github"></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Weather Dashboard</h3>
+              <p>
+                A responsive weather application with location-based forecasts,
+                interactive maps, and weather alerts. Built with React and
+                integrated with multiple weather APIs.
+              </p>
+              <div class="project-tech">
+                <span>React</span>
+                <span>OpenWeather API</span>
+                <span>Chart.js</span>
+                <span>Geolocation</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+      <div class="container">
+        <div class="section-header">
+          <h2>Experience</h2>
+          <p>My professional journey</p>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>Senior Full Stack Developer</h3>
+              <span class="company">TechCorp Solutions</span>
+              <span class="period">2022 - Present</span>
+              <p>
+                Led development of enterprise-scale web applications, mentored
+                junior developers, and implemented CI/CD pipelines. Increased
+                application performance by 40% through optimization techniques.
+              </p>
+              <div class="experience-tech">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>AWS</span>
+                <span>Docker</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>Full Stack Developer</h3>
+              <span class="company">StartupXYZ</span>
+              <span class="period">2020 - 2022</span>
+              <p>
+                Developed and maintained multiple client projects using modern
+                web technologies. Collaborated with design team to implement
+                pixel-perfect UI components and responsive designs.
+              </p>
+              <div class="experience-tech">
+                <span>Vue.js</span>
+                <span>Python</span>
+                <span>PostgreSQL</span>
+                <span>Heroku</span>
+              </div>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-content">
+              <h3>Junior Developer</h3>
+              <span class="company">WebDev Agency</span>
+              <span class="period">2019 - 2020</span>
+              <p>
+                Started my professional journey building websites and web
+                applications. Learned industry best practices and contributed to
+                various client projects.
+              </p>
+              <div class="experience-tech">
+                <span>HTML/CSS</span>
+                <span>JavaScript</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Get In Touch</h2>
+          <p>Let's work together</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <p>charls@example.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <p>+1 (555) 123-4567</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Location</h4>
+                <p>San Francisco, CA</p>
+              </div>
+            </div>
+            <div class="social-links">
+              <a href="#" class="social-link" title="GitHub Profile"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a href="#" class="social-link" title="LinkedIn Profile"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+              <a href="#" class="social-link" title="Twitter Profile"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="social-link" title="Dribbble Profile"
+                ><i class="fab fa-dribbble"></i
+              ></a>
+            </div>
+          </div>
+          <div class="contact-form">
+            <form id="contactForm">
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Your Name"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Subject"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Your Message"
+                  rows="5"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2024 Charls. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
